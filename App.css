@@ -1,0 +1,83 @@
+.title{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: #004015;
+    height: 150px;
+}
+.title h1{
+    font-size: 3em;
+}
+body{
+    margin: 0px;
+}
+.container{
+    margin: 0px;
+}
+.postSection{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: #004015 3px solid;
+    margin: 15px 0px 15px 150px;
+    width: 40%;
+    height: 100px;
+    font-family: system-ui;
+}
+.postSection div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    margin: 0px;
+}
+.postSection div hr{
+    width: 100%;
+}
+.menuClass{
+    width: 100%;
+
+}
+.menuClass div button{
+    background: purple;
+    color: white;
+    border: none;
+    outline: none;
+    margin: 10px;
+    height: 25px;
+    width: 70px;
+    border-radius: 5px;
+}
+.menuClass div .btnDiv{
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-around;
+    width: 100%;
+}
+.menu{
+    border: #004015 3px solid;
+    width: 20%;
+    margin-right: 100px;
+    margin-top: 15px;
+    height: fit-content;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.posts{
+        width: 100%;
+}
+.btnDiv button:hover{
+    transition: .2s;
+    background: #06b440;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px black;
+}
